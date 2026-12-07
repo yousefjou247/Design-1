@@ -1,12 +1,28 @@
 # Bioenergetics of Exercise — Teaching Deck
-## PHASE 1 (REVISED v2): Scientific Review & Slide Storyboard
+## PHASE 1 (REVISED v3): Scientific Review & Slide Storyboard
 
-**Status:** Revised per your feedback. Awaiting final approval. No PowerPoint has been built.
+**Status:** v3. The deck is restructured to **20 slides** (your 19-slide plan plus one justified split). Awaiting final approval. No PowerPoint has been built.
 **Reference check:** All PMIDs/DOIs were verified via PubMed (2026-12-07). The NSCA textbook could not be opened from here. NSCA-derived values are labeled `NSCA`, and **edition year and page numbers stay PENDING** until you check them against your copy.
 
 ---
 
-## 0. WHAT CHANGED IN v2
+## 0. WHAT CHANGED IN v3
+
+| Area | Change |
+|---|---|
+| **Slide count** | 27 → **20**. Your 19-slide structure is used as given, with one exception: **your Slide 18 is split into two slides**, "Myths vs Reality" and "Key Takeaways + Scenario Check" (see rationale below) |
+| **Content** | Nothing in the scientific content was deleted. Section D2 shows where every element of the 27-slide version now lives: on a slide or in the speaker notes |
+| **Text budget** | Every teaching slide has at most **~45 words of on-slide text**. Excluded: slide 1, the references slide, and diagram labels of 1–3 words. Detail moved to the notes is listed per slide |
+| **Slide 14** | Built as **two visibly separate panels** with a divider. Resistance-training rest **between sets** on one side, interval-conditioning **work:rest ratios** on the other, headed "Different tools: not interchangeable" |
+| **Hypertrophy rest** | Moved from "From Lab to Gym Floor" to the resistance-training panel of Slide 14, still marked `Supplementary` |
+| **Scenario check** | 4 applied client cases with decision questions. Each case draws on at least two earlier slides. Model answers are in the notes, and an optional click-to-reveal answer can sit on the slide |
+| **Audit (B)** | Unchanged from v2 |
+
+**Why 20 rather than 19.** The merged Slide 18 would need 5 myth/reality pairs, 6 takeaways and several scenarios on one slide, which is about 3× the text budget. Shrinking it would mean cutting myths to one-liners and the scenarios to one or two short questions, which defeats your requirement that the scenarios be meaningful. Every other merge in your plan fits cleanly within the text budget. **If you still prefer 19,** the fallback is to keep the 5 myths as a compact strip at the top of the scenario slide and move the 6 takeaways into the notes. I don't recommend it.
+
+---
+
+## 0b. v2 CHANGES (for reference; slide numbers refer to the 27-slide version)
 
 | Area | Change |
 |---|---|
@@ -139,67 +155,114 @@
 
 ---
 
-## C. FINAL EDUCATIONAL STRUCTURE (unchanged, approved)
+## C. FINAL EDUCATIONAL STRUCTURE (20 slides)
 
 | Part | Purpose | Slides |
 |---|---|---|
-| 0. Hook | Why a coach should care | 1–3 |
-| 1. The Currency | ATP and how it's refilled | 4–5 |
-| 2. The Three Engines | Mechanism → speed/capacity → recovery → coaching lever | 6–13 |
-| 3. How They Work Together | Rate vs capacity, continuum, maximal-effort contributions | 14–16 |
-| 4. Recovery Physiology | O₂ deficit, steady state, EPOC | 17–18 |
-| 5. On the Gym Floor | Rest, work:rest ratios, scenarios, HIIT, concurrent training | 19–24 |
-| 6. Lock It In | Myths, takeaways + scenario check, references | 25–27 |
+| 0. Hook | Why a coach should care | 1–2 |
+| 1. The Currency | ATP and how it's refilled | 3–4 |
+| 2. The Three Engines | Mechanism → speed/capacity → recovery → coaching lever | 5–10 |
+| 3. How They Work Together | Rate vs capacity, continuum, maximal-effort contributions | 11–12 |
+| 4. Recovery Physiology | O₂ deficit, steady state, EPOC | 13 |
+| 5. On the Gym Floor | Rest vs work:rest, scenarios, HIIT, concurrent training | 14–17 |
+| 6. Lock It In | Myths, takeaways + scenario check, references | 18–20 |
 
 ---
 
-## D. SLIDE-BY-SLIDE STORYBOARD (revised)
+## D. SLIDE-BY-SLIDE STORYBOARD (v3, 20 slides)
 
-**Global rules:** English-only slide text · left-to-right layout · Phosphagen = **Electric Red**, Glycolytic = **Amber**, Oxidative = **Teal**, ATP = gold accent · evidence badge per slide: `NSCA`, `Study`, `⚠ Corrected`, `Supplementary`, or `Estimate` · speaker notes in Egyptian Arabic, structured as **Opening → Science → Terms → Visual walkthrough → Coaching application → Transition**.
+**Global rules (unchanged):** English-only slide text · left-to-right layout · Phosphagen = **Electric Red**, Glycolytic = **Amber**, Oxidative = **Teal**, ATP = gold accent · evidence badge per slide: `NSCA`, `Study`, `⚠ Corrected`, `Supplementary`, or `Estimate` · ≤ ~45 words of on-slide text · speaker notes in Egyptian Arabic, structured as **Opening → Science → Terms → Visual walkthrough → Coaching application → Transition**.
 
-**Rows marked ✱ were revised in v2.**
+**Merged-slide layout rule:** one **primary visual** carries the learning objective, using ~60–70% of the slide. The merged concept sits in a clearly separate **secondary zone**: a side panel, a strip, or a callout. The headline states the single idea that links the two.
 
-| # | Slide title | Learning objective | On-slide content | Visual | Speaker notes cover |
+| # | Slide title | Learning objective | On-slide content | Layout & visual | Speaker notes cover (moved detail in *italics*) |
 |---|---|---|---|---|---|
 | 1 | **Bioenergetics of Exercise** | — | Subtitle "From ATP to Program Design"; audience tag | Muscle fiber close-up flowing into a glowing ATP molecule (illustration) | Course framing; the two questions that run through every slide |
-| 2 | **Your Learning Journey** | Know the path | 6 parts, 6 outcomes | Horizontal journey map; system colors appear at Part 2 | How the session builds |
-| 3 | **Supply vs Demand** | Fatigue = ATP supply rate < demand | "Demand > Supply → Fatigue" | Tank + tap + three colored refill pipes | Sprint vs jog hook; catabolism/anabolism; training improves resynthesis *rate* |
-| 4 ✱ | **ATP: The Only Spendable Energy** | ATP is the direct energy source; stores are tiny and protected | ATP + H₂O → ADP + Pi + H⁺ + energy · "~80–100 g in all skeletal muscle (estimate)" · "Enough for only a few seconds of maximal work" · "Falls by at most ~50–60%, even at exhaustion" | Labeled molecule (adenine–ribose–3 phosphates), terminal bond highlighted; three ATPase icons (myosin, Ca²⁺, Na⁺/K⁺); `Estimate` badge on the 80–100 g figure | **What the 80–100 g means** (total in muscle at any moment, not per muscle, not daily use), the concentration-based calculation labeled as an estimate; why the H⁺ matters later; Karatzaferi: a 10-s sprint lowered ATP only in Type II fibers |
-| 5 | **Three Ways to Rebuild ATP** | 3 systems, 2 mechanisms | Hub diagram; *Substrate-level* vs *Oxidative phosphorylation*; locations | ATP hub with three colored feeder lines + sarcoplasm/mitochondria tags | Two mechanisms, color code introduced |
-| 6 ✱ | **Phosphagen System** | PCr refills ATP instantly | CK reaction · "PCr ≈ 3–4× ATP (human biopsies), higher in Type II fibers" · fastest rate, smallest store | PCr handing its phosphate to ADP (CK labeled); sprint/jump icon | Mass action; adenylate kinase + AMP; textbook 4–6× vs biopsy ~3–3.5× explained; Karatzaferi 10-s sprint data (PCr −46–62%) |
-| 7 ✱ | **PCr Recovery: Fast, Then Slow** | Recovery is biphasic, oxygen-dependent and context-dependent | Two-phase curve labeled **Fast phase** (half-time ~21–22 s, Harris) and **Slow phase** (half-time >170 s, Harris) · "No blood flow = no PCr recovery" · Protocol box: **Harris 1976** (quadriceps; exhaustive dynamic & sustained isometric) vs **Bogdanis 1996** (30-s all-out cycle sprint → ~79% at ~4 min) · Footer: "NSCA approximate values: ~50% ≈ 30 s · most by 3–5 min · full may take ~8 min" | Biphasic curve with two shaded phases; small occlusion inset; side-by-side protocol cards | Why two phases; why the numbers differ between studies (contraction type, depletion depth, blood flow, fiber type); Trump occlusion → −15% work; **coaching:** 3–5 min for heavy/maximal sets restores *most* PCr, not all |
-| 8 | **Glycolysis** | Carbohydrate → pyruvate | Glucose net 2 · Glycogen net 3 · PFK = key regulator | Pathway strip; "invest 2 / earn 4" counter | PFK regulation; glycogen stores |
-| 9 | **The Pyruvate Fork** | Fast vs slow glycolysis | → Lactate (NAD⁺ regenerated) / → Acetyl-CoA (mitochondria) | Fork diagram, amber vs teal branch | Fate depends on glycolytic rate vs mitochondrial capacity |
-| 10 ✱ | **Lactate: Marker, Fuel, Not the Villain** | Correct the "lactic acid" myth, while being honest about the debate | Agreed facts: ① lactate = fuel (heart, Type I fibers, liver/Cori cycle) ② lactate rises **with** acidosis, so it is a marker ③ lactate ≠ DOMS · Panel: "**Where does the H⁺ come from?** One leading model: ATP breakdown outside the mitochondria (Robergs 2004). Contested by a physicochemical model (Lindinger 2005)" | Lactate shuttle arrows to heart/fibers/liver; small "Two models" panel with balanced design | Robergs model step by step (1 H⁺ consumed per pyruvate → lactate); what the physicochemical critique argues, in simple terms; why coaches can still use the agreed points; "burn" = metabolite accumulation incl. H⁺ |
-| 11 ✱ | **Lactate Thresholds** | Use thresholds as individual landmarks | Lactate curve vs intensity · **LT1** = first rise above baseline · **MLSS** = highest intensity where production = clearance · **OBLA** = fixed 4 mmol/L reference · Note: "Typical LT1: ~50–60% VO₂max untrained, ~70–80% trained, with large individual variation" | Correctly scaled curve; LT1 and MLSS marked as **individual** points; OBLA drawn as a horizontal **fixed** 4 mmol/L line that crosses different curves at different intensities (2 example curves) | Fixed vs individual thresholds; Faude: 25 LT concepts; why one person's MLSS may sit below or above 4 mmol/L; training shifts the curve right; active recovery near ~LT clears lactate fastest (Menzies) |
-| 12 | **The Mitochondria: The Main Factory** | All fuels → Acetyl-CoA → Krebs → ETC | O₂ = final electron acceptor; slow rate, huge capacity | Mitochondrion cross-section, three fuel inputs | Pathway step by step; protein role; oxidative system refills PCr |
-| 13 ✱ | **Fuel Yield & Fuel Use** | Fat yields more ATP but more slowly; fuel *mix* shifts | Yield cards: glucose ~32 · glycogen ~33 · palmitate >100 · triglyceride >300 · "Fat is oxidized from the start; its **share** changes" | Crossover chart (relative fuel share vs intensity); mini-chart: fat share rises over prolonged exercise | Why fat can't fuel a sprint (rate); crossover; "fat-burning zone" ≠ fat loss |
-| 14 | **Rate vs Capacity** | Inverse relationship | 5-rank ladder | Mirrored bar chart in system colors | Why no one sprints for 10 minutes |
-| 15 ✱ | **One Continuum, Not Three Switches** | All three systems contribute at the same time | "All systems on, all the time" · "Intensity = primary driver · Duration = secondary" | Three **overlapping** colored curves across time; the red curve never "switches off" abruptly, and teal is present from second 0 | The sequential-switch myth (Gastin); why early aerobic contribution was underestimated in older charts |
-| 16 ✱ | **Who Carries the Load? (Maximal Efforts)** | Map maximal-effort duration to the *dominant* contributor | Continuous gradient bar (red → amber → teal) with **approximate** zones: first seconds · ~6–30 s · ~30 s–2 min · ~2–3 min · >3 min · Marker: "Aerobic = anaerobic at ~75 s (range 1–2 min)" · Caption: "Applies to all-out efforts of that duration" | Gradient bar with soft transitions; maximal-effort examples: **1RM lift / vertical jump** (~1–3 s), **100 m sprint** (~10–12 s), **400 m** (~45–60 s), **800 m** (~2 min), **1500 m** (~3.5–4.5 min), **5 km** race (~15–25 min) | Why these are "maximal for that duration"; the % at each point depends on the athlete's training; why the old % tables were replaced |
-| 17 | **Oxygen Deficit, Steady State & EPOC** | What happens at the start and end of exercise | Three labeled zones | VO₂-over-time curve with shaded deficit and EPOC | Oxygen kinetics; what EPOC restores |
-| 18 ✱ | **EPOC: Reality Check** | Calibrate fat-loss expectations | "In the studies reviewed by LaForgia et al. (2006), EPOC equalled **~6–15% of the net O₂ cost of the exercise**" · "Increases with intensity (exponentially) and duration (linearly, ≥50–60% VO₂max)" · "The energy used **during** the session matters most" | Stacked bar: exercise O₂ cost vs EPOC slice, labeled "illustrative, based on reviewed studies" | Why this is not a universal calorie %; protocol dependence; resistance-exercise EPOC still unclear; how to talk to fat-loss clients |
-| 19 | **Rest Dictates Adaptation** | Rest length changes the stimulus | 3RM squat: 30 s vs 3–5 min rest | Two-column comparison: PCr gauge, load, bar speed, dominant system | Links to slides 6–7; when short rest *is* the goal |
-| 20 ✱ | **Work:Rest Ratios (Starting Guidelines)** | Starting points for interval conditioning | Header tag: "**Starting guidelines — interval conditioning, not fixed prescriptions**" · 4 cards: Phosphagen 1:12–1:20 · Fast glycolysis 1:3–1:5 · Glycolytic + oxidative 1:3–1:4 · Oxidative 1:1–1:3 (each with % max power + work time) · Footer: "Adjust to fitness · mode · achieved intensity · repeatability" | Card row in system colors with work/rest bars | How each ratio follows from recovery kinetics; how to adjust in practice (e.g., if output drops >X between reps, extend rest — framed as coach judgment, no invented threshold) |
-| 21 ✱ | **From Lab to Gym Floor** | Apply the logic | 4 scenarios: Heavy strength · Repeated sprints · Moderate continuous · HIIT (system + reasoning + starting point) · **Supplementary panel** (badge: `Supplementary — beyond core bioenergetics`): "**Hypertrophy rest:** rest long enough to keep load × reps. Evidence: >60 s may give a small benefit; little difference beyond ~90 s (Singer 2024); 3 min > 1 min in trained men (Schoenfeld 2016). 60–90 s is not a universal optimum" | 2×2 grid with exercise photos + a distinct supplementary strip (different border style) | Decision chain for each scenario; repeated-sprint aerobic contribution (Bogdanis, Trump); hypertrophy rest explained as **volume preservation**, not energy-system targeting |
-| 22 | **HIIT: 9 Programming Variables** | HIIT is a set of adjustable variables | 9 dials; target: time at ≥90% VO₂max | Control panel of 9 labeled dials | Buchheit & Laursen; how each dial shifts the emphasis |
-| 23 | **Concurrent Training: What the Evidence Shows** | Evidence, not dogma | 2012 vs 2022 meta-analysis: max strength / hypertrophy / explosive power | Two evidence panels + "what changed" arrow | Wilson vs Schumann; Lundberg fiber-level nuance |
-| 24 | **Why Interference Happens & What To Do** | Multi-factor mechanisms; practical rules | Mechanisms: fatigue · glycogen · total volume · signaling (*proposed*) · Rules: goal first · ≥3 h apart when power matters · manage endurance frequency/duration | Mechanism web + rules column | Why the AMPK–mTOR story is incomplete (Fyfe); mixed evidence on running vs cycling |
-| 25 ✱ | **Myths vs Reality** | Fix the 5 most common errors | ① "Lactic acid causes the burn and DOMS" ② "Systems switch on one by one" ③ "**Fat burning starts after 20 minutes**" → *Reality: fat is oxidized from the start; its relative contribution changes with intensity and duration* ④ "EPOC is the fat-loss secret" ⑤ "Cardio kills your gains" | Flip-card grid: myth (grey) → reality (system color) | One-sentence client explanation for each; link back to the slide where each was taught |
-| 26 | **Key Takeaways + Scenario Check** | Consolidate & recall | 6 rules + 3 client scenarios ("Which system? What rest?") | Rules left, scenario cards right | Model answers with reasoning |
-| 27 | **References** | Transparency | NSCA (**edition/pages pending**) + verified studies with PMIDs/DOIs | Two-column list | — |
+| 2 | **Learning Journey + Supply vs Demand** | Know the path; fatigue = ATP supply rate falling behind demand | Headline: "Fatigue = supply can't keep up with demand" · 6 journey stops (one word each) | **Primary (right ~65%):** tank + demand tap + three refill pipes in system colors. **Secondary (left strip):** vertical 6-step journey stepper | How the session builds; sprint vs jog hook; *catabolism vs anabolism*; training improves resynthesis **rate**, not the chemistry |
+| 3 | **ATP: The Only Spendable Energy** | ATP is the direct energy source; stores are tiny and protected | ATP + H₂O → ADP + Pi + H⁺ + energy · "~80–100 g in all skeletal muscle" `Estimate` · "Enough for only a few seconds of maximal work" · "Falls by at most ~50–60%, even at exhaustion" | Labeled molecule (adenine–ribose–3 phosphates), terminal bond highlighted; three ATPase icons (myosin, Ca²⁺, Na⁺/K⁺) | What the 80–100 g means; *the concentration-based calculation, labeled as an estimate*; why the H⁺ matters later; *Karatzaferi: a 10-s sprint lowered ATP only in Type II fibers*; *ATPase roles* |
+| 4 | **Three Ways to Rebuild ATP** | 3 systems, 2 mechanisms | Hub: ADP + Pi → ATP · *Substrate-level* vs *Oxidative phosphorylation* · sarcoplasm / mitochondria | ATP hub with three colored feeder lines + location tags | The two mechanisms; the color code that stays for the rest of the deck |
+| 5 | **Phosphagen System** | PCr refills ATP instantly | CK reaction · "PCr ≈ 3–4× ATP (human biopsies); higher in Type II fibers" · "Fastest rate, smallest store" | PCr handing its phosphate to ADP (CK labeled); sprint/jump icon | Mass action; *adenylate kinase + AMP as a glycolysis signal*; *textbook 4–6× vs biopsy ~3–3.5×*; *Karatzaferi 10-s sprint: PCr −46–62%* |
+| 6 | **PCr Recovery: Fast, Then Slow** | Recovery is biphasic, oxygen-dependent and context-dependent | "Fast phase · half-time ~21–22 s" · "Slow phase · half-time >170 s" · "No blood flow → no PCr recovery" · Footer: "NSCA approx.: ~50% ≈ 30 s · most by 3–5 min · full may take ~8 min" | **Primary:** biphasic curve with two shaded phases. **Secondary:** two small protocol cards (Harris 1976 vs Bogdanis 1996) + occlusion icon | *Harris protocol (quadriceps; exhaustive dynamic vs sustained isometric; PCr 15–16%)*; *Bogdanis protocol (30-s cycle sprint; ~79% at 3.8 min; r = 0.84 with power recovery)*; *Trump occlusion → −15% work*; why the numbers differ; **coaching:** 3–5 min restores *most*, not all |
+| 7 | **Glycolysis + The Pyruvate Fork** | Carbohydrate → pyruvate → two possible fates | "Glucose: net 2 ATP · Glycogen: net 3 ATP" · "PFK = key regulator" · Branches: "→ Lactate (regenerates NAD⁺)" / "→ Acetyl-CoA (mitochondria)" | **One continuous left-to-right flow:** glucose/glycogen → pathway strip with an "invest 2 / earn 4" counter → pyruvate → fork into amber branch (lactate) and teal branch (mitochondria, pointing ahead to slide 10) | *Why glycogen yields one more ATP (skips hexokinase)*; *PFK regulation (ATP inhibits; AMP activates)*; *glycogen stores: muscle ~300–400 g, liver ~70–100 g*; *equations 3.4/3.5*; pyruvate's fate depends on **glycolytic rate vs mitochondrial capacity**; fast/slow terminology |
+| 8 | **Lactate: Marker, Fuel, Not the Villain** | Correct the myth while being honest about the debate | ① Fuel for heart, Type I fibers, liver ② Rises **with** acidosis → a marker ③ Not the cause of DOMS · Small panel: "Source of H⁺? One leading model vs a contested view" | **Primary:** lactate shuttle arrows to heart, fibers, liver (Cori cycle). **Secondary:** balanced "Two models" mini-panel | *Robergs model step by step (1 H⁺ consumed per pyruvate → lactate)*; *Lindinger's physicochemical critique in simple terms*; the points both sides accept; "burn" = metabolite accumulation incl. H⁺; *DOMS mechanism*; *lactate clears within ~1 h; DOMS peaks 24–72 h* |
+| 9 | **Lactate Thresholds** | Thresholds are individual landmarks; OBLA is a fixed reference | "LT1 = first rise above baseline" · "MLSS = production = clearance" · "OBLA = fixed 4 mmol/L" · Note: "Typical LT1 ~50–60% VO₂max untrained, ~70–80% trained; large individual variation" | Two example lactate curves; LT1/MLSS marked as **each person's own** points; OBLA drawn as one horizontal line crossing the two curves at different intensities | *Faude: 25 LT concepts in 3 categories*; why MLSS can sit below or above 4 mmol/L; training shifts the curve right; *Menzies: active recovery near ~LT clears lactate fastest* |
+| 10 | **The Mitochondria + Fuel Yield & Fuel Use** | All fuels converge on aerobic ATP production; fat yields more but more slowly; the fuel **mix** shifts | Pathway labels · Yield chips: "Glucose ~32 · Glycogen ~33 · Palmitate >100 · Triglyceride >300" · "Fat is oxidized from the start; its **share** changes" | **Primary (left ~60%):** mitochondrion cross-section with 3 fuel inputs → Acetyl-CoA → Krebs → ETC → ATP + H₂O + CO₂ (O₂ marked as final acceptor). **Secondary (right):** yield chips on top + compact crossover chart below | *Krebs/ETC step by step*; *beta-oxidation*; *protein 3–18% in >90 min; ammonia → urea*; *rest ~70% fat / 30% CHO*; *crossover; fat share drifts up in prolonged work*; why fat can't fuel a sprint (rate); the oxidative system refills PCr; "fat-burning zone" ≠ fat loss |
+| 11 | **Rate vs Capacity + Energy System Continuum** | Fast systems run out, big systems are slow, and all of them run together | Headline: "One continuum, not three switches" · "Intensity = primary driver · Duration = secondary" | **Secondary (top strip):** mirrored bar pair, rate vs capacity, 5 ranks in system colors. **Primary (below):** three **overlapping** curves over time; teal is present from second 0 and red fades gradually | *5-rank ladder explained*; why no one sprints for 10 minutes; the sequential-switch myth; *Gastin: early aerobic contribution was underestimated in older charts* |
+| 12 | **Energy System Contribution During Maximal Efforts** | Map all-out effort duration to the dominant contributor | Gradient bar with approximate zones · Marker: "Aerobic = anaerobic at ~75 s (range 1–2 min)" · Caption: "All-out efforts of that duration" | Red → amber → teal gradient with soft transitions; examples: 1RM / vertical jump · 100 m · 400 m · 800 m · 1500 m · 5 km | Why each example is "maximal for that duration"; *zone boundaries are approximate (NSCA)*; why the old % tables were dropped; contributions vary with training status |
+| 13 | **Oxygen Deficit, Steady State & EPOC** | What happens at the start and end of exercise, and what EPOC really adds | Zone labels · Callout `Reality check`: "EPOC ≈ 6–15% of the net O₂ cost of exercise (in the studies reviewed by LaForgia 2006)" · "Energy used during the session matters most" | **Primary:** VO₂-over-time curve with shaded deficit, plateau and EPOC. **Secondary (right callout):** small stacked bar, exercise O₂ cost vs EPOC slice, labeled "illustrative" | Oxygen kinetics step by step; *what EPOC restores (PCr, O₂ stores, temperature, lactate handling)*; *EPOC rises exponentially with intensity and linearly with duration at ≥50–60% VO₂max*; *why 6–15% is not a universal calorie %; protocol dependence; resistance-exercise EPOC unclear*; talking to fat-loss clients |
+| 14 | **Rest & Recovery: Strength vs Interval Conditioning** | **Two different tools.** Rest between resistance sets is set by the goal of the **next set**; work:rest ratios in conditioning are set by the **energy system targeted** | Divider label: "**Different tools: not interchangeable**" · **Left: "Resistance training · rest between sets":** "Max strength / power: 3–5 min (restores most PCr)" · `Supplementary` "Hypertrophy: rest enough to keep load × reps; little gain beyond ~90 s" · **Right: "Interval conditioning · work:rest ratios"** tag "Starting guidelines": 1:12–1:20 · 1:3–1:5 · 1:3–1:4 · 1:1–1:3 | Two panels with **different visual languages**. Left: barbell icon + rest timer + mini "30 s vs 3–5 min" PCr gauges. Right: 4 mini cards in system colors with work/rest bars. Vertical divider with the label | *3RM squat: 30 s vs 3–5 min rest (PCr, load, bar speed)*; *Schoenfeld 2016: 3 min > 1 min; Singer 2024: >60 s small benefit, little difference >90 s; mechanism = volume preservation*; *% max power + work time for each ratio*; adjust ratios to fitness, mode, achieved intensity, repeatability; **why the two must not be mixed** (Source 1's "1:12–1:20 for 1–5RM" error) |
+| 15 | **From Lab to Gym Floor** | Apply the decision chain: goal → system → duration/intensity → recovery | 4 scenario cards: Heavy strength · Repeated sprints · Moderate continuous · HIIT (each: dominant system + one-line reason) | 2×2 grid with exercise photos, each card framed in its dominant system color | Full decision chain for each card; *repeated sprints: aerobic share rises (Bogdanis ~49%; Trump)*; how slides 5–13 justify each choice |
+| 16 | **HIIT: 9 Programming Variables** | HIIT is a set of adjustable variables | 9 dials; target "time at ≥90% VO₂max" | Control panel of 9 labeled dials | *Buchheit & Laursen Parts I & II*; how each dial shifts the energy-system emphasis |
+| 17 | **Concurrent Training: Evidence, Interference & Solutions** | What the evidence shows, why interference may happen, what to do | **Evidence (left):** 3 rows (Max strength · Hypertrophy · Explosive power) × 2 columns (2012 vs 2022) with ↓ / ≈ symbols · **Mechanisms (centre strip):** 4 icons: Fatigue · Glycogen · Volume · Signaling *(proposed)* · **Solutions (right):** "Goal first" · "≥3 h apart when power matters" · "Manage endurance frequency & duration" | Three-zone layout read left to right: evidence → why → what to do | *Wilson 2012 effect sizes (power 0.55 vs 0.91; hypertrophy 0.85 vs 1.23)*; *Schumann 2022 (43 studies; explosive SMD −0.28; same session worse; no running vs cycling difference)*; *Lundberg 2022 fiber-level effect, running worse for Type I*; *Fyfe: AMPK–mTOR not shown acutely in humans*; running vs cycling evidence is mixed |
+| 18 | **Myths vs Reality** | Fix the 5 most common errors | ① Lactic acid causes the burn and DOMS ② Systems switch on one by one ③ Fat burning starts after 20 min → *fat is oxidized from the start; its share changes with intensity and duration* ④ EPOC is the fat-loss secret ⑤ Cardio kills your gains | Flip-card grid: myth (grey) → reality (system color), each card tagged with the slide where it was taught | One-sentence client explanation for each; link back to slides 8, 11, 10, 13, 17 |
+| 19 | **Key Takeaways + Scenario Check** | Consolidate and **apply** under realistic constraints | **Left:** 6 takeaway rules (≤6 words each) · **Right:** 4 case cards (below) | Rules column + 4 case cards; optional click-to-reveal answer per card | Model answers with reasoning, citing the relevant slides |
+| 20 | **References** | Transparency | NSCA (**edition/pages pending**) + verified studies with PMIDs/DOIs | Two-column list | — |
+
+**Slide 19: the 4 case cards (questions shown on the slide; model answers in the notes)**
+
+| Case | On-slide question | What it tests (model answer in notes) |
+|---|---|---|
+| **A. Repeated sprints** | "A footballer does 6-s sprints with 20 s rest. Power drops by sprint 4. Why, and what do you change?" | PCr fast/slow recovery; growing aerobic share; extend rest or reduce reps depending on the goal (repeat-sprint ability vs maximal speed) |
+| **B. Heavy squats, short rest** | "A client rests 45 s between 3RM squat sets 'to keep the heart rate up'. What happens, and what do you advise?" | PCr kinetics; glycolytic shift; load and bar-speed loss; rest-interval vs work:rest distinction (slide 14) |
+| **C. Fat-loss client** | "A client wants 'fat-burning zone' cardio only and believes HIIT burns fat for 24 h afterwards. How do you explain it, and what do you program?" | Fuel *share* vs total energy expenditure; EPOC calibration; total work is what matters |
+| **D. Concurrent training** | "A strength athlete wants to add 4 runs per week, right before squat sessions. What is the risk, and how do you schedule it?" | Explosive-strength attenuation; same-session effect; ≥3 h separation; manage frequency and duration; mixed running-vs-cycling evidence |
+
+**Six takeaway rules (slide 19, left column)**
+1. Intensity picks the system.
+2. All systems always contribute.
+3. PCr needs minutes, not seconds.
+4. Lactate is fuel, not waste.
+5. Rest ≠ work:rest ratio.
+6. EPOC is a bonus, not the plan.
 
 ---
 
-## E. LEARNING FLOW (unchanged)
+## D2. CONTENT PRESERVATION MAP (27 → 20)
 
-1. **Why (3):** fatigue is a supply-vs-demand problem.
-2. **Currency (4–5):** ATP is tiny and protected → three refill systems with permanent colors.
-3. **Engines (6–13):** same pattern for each system, *mechanism → speed/capacity → recovery → coaching lever*. Misconceptions are corrected where the mechanism is taught.
-4. **Integration (14–16):** compare → overlap → map to maximal-effort durations.
-5. **Recovery (17–18):** what happens after the effort, with honest EPOC calibration.
-6. **Application (19–24):** every recommendation traces back to a mechanism slide. Guidelines are labeled as starting points, and supplementary content is labeled as such.
-7. **Consolidation (25–27):** myths recalled, scenario check, references.
+| v2 slide | v3 slide | Where its content now lives |
+|---|---|---|
+| 1 Title | 1 | Unchanged |
+| 2 Learning Journey | 2 | Left strip |
+| 3 Supply vs Demand | 2 | Primary visual; catabolism/anabolism → notes |
+| 4 ATP | 3 | Unchanged; calculation → notes |
+| 5 Three Ways | 4 | Unchanged |
+| 6 Phosphagen | 5 | Unchanged; adenylate kinase, AMP, 4–6× discussion → notes |
+| 7 PCr Recovery | 6 | Curve on slide; full protocol details + Trump → notes |
+| 8 Glycolysis | 7 | Left half of the flow; PFK regulation, glycogen stores, equations → notes |
+| 9 Pyruvate Fork | 7 | Right half of the flow |
+| 10 Lactate | 8 | Unchanged; Robergs/Lindinger detail → notes |
+| 11 Lactate Thresholds | 9 | Unchanged; Faude, Menzies → notes |
+| 12 Mitochondria | 10 | Primary visual; Krebs/ETC steps, protein → notes |
+| 13 Fuel Yield & Use | 10 | Secondary panel; 70/30 at rest, prolonged drift → notes |
+| 14 Rate vs Capacity | 11 | Top strip; full rank explanation → notes |
+| 15 Continuum | 11 | Primary visual |
+| 16 Maximal Efforts | 12 | Unchanged |
+| 17 O₂ Deficit / EPOC | 13 | Primary visual |
+| 18 EPOC Reality Check | 13 | Callout; LaForgia details → notes |
+| 19 Rest Dictates Adaptation | 14 | Left panel; 3RM example → mini-gauges + notes |
+| 20 Work:Rest Ratios | 14 | Right panel; % max power and work times → notes |
+| 21 Lab to Gym (4 scenarios) | 15 | Unchanged |
+| 21 Hypertrophy panel | 14 | Left panel, `Supplementary`; study details → notes |
+| 22 HIIT | 16 | Unchanged |
+| 23 Concurrent Evidence | 17 | Left zone; effect sizes → notes |
+| 24 Mechanisms & Rules | 17 | Centre + right zones; Fyfe → notes |
+| 25 Myths | 18 | Unchanged |
+| 26 Takeaways + Scenarios | 19 | Expanded to 4 applied cases |
+| 27 References | 20 | Unchanged |
+
+**Nothing removed.** Every audit item used in v2 is still on a slide or in the notes.
+
+---
+
+## E. LEARNING FLOW (v3)
+
+1. **Why (1–2):** the journey is shown next to the core problem: fatigue happens when ATP supply can't keep up with demand.
+2. **Currency (3–4):** ATP is tiny and protected → three refill systems with permanent colors.
+3. **Engines (5–10):** each system follows *mechanism → speed/capacity → recovery → coaching lever*. Glycolysis and pyruvate's fate are one continuous flow (7) that hands off to the mitochondria (10). Misconceptions are corrected where the mechanism is taught (lactate on 8, fuel share on 10).
+4. **Integration (11–12):** rate-vs-capacity explains *why* the continuum exists, so they share a slide. Slide 12 then maps the continuum onto real maximal efforts.
+5. **Recovery (13):** oxygen kinetics, with the EPOC reality check attached to the curve it explains.
+6. **Application (14–17):** first the critical distinction (rest between sets ≠ work:rest ratios), then decisions in practice, then HIIT variables, then concurrent training as the most complex programming case.
+7. **Consolidation (18–20):** myths recalled with links to their source slides → takeaways → four applied cases that each combine at least two earlier concepts → references.
 
 ---
 
