@@ -160,7 +160,7 @@ Used **only** where needed and labelled "NSCA (as reported in source; not verifi
 6. **All invented coaching numbers** were replaced with generic scenarios.
 7. **All training recommendations** (work:rest ratios, rest intervals, volume, separation times) are labelled as **starting guidelines**, not universal rules.
 
-## H. Final quality control (deck v1, 103 slides)
+## H. Final quality control (EBF edition, 104 slides)
 
 | Check | Result |
 |---|---|
@@ -173,5 +173,5 @@ Used **only** where needed and labelled "NSCA (as reported in source; not verifi
 | Unsupported numbers | Textbook-only values are tagged "TEXTBOOK VALUES · UNVERIFIED" on the slide and listed in Section F |
 | Spelling | Dictionary check passed. US spelling standardized throughout (e.g. "fiber", "signaling", "remodeling"). |
 | Overlap and readability | Every slide was rendered and inspected. Label overlaps on four diagrams (glycolysis, lactate curve, critical power, course map) were fixed. |
-| File integrity | The PPTX passed Office XML validation. The PDF exported at 103 pages. |
+| File integrity | The PPTX passed Office XML validation. The PDF exported at 104 pages (103 content slides plus the EBF closing slide). |
 | Charts | Native, editable PowerPoint charts, used only for published study data. Schematics are tagged "ILLUSTRATIVE". |

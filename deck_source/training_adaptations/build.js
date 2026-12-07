@@ -7,15 +7,21 @@ const { T, box, rect, arrow, pill } = h;
 const OUT = process.argv[2] || "ta.pptx";
 
 // ================= OPENING =================
+const { logo, line } = h;
 {
   const s = pres.addSlide({ masterName: "PLAIN" });
-  T(s, "COURSE FOR PERSONAL TRAINERS", { x: 0.8, y: 1.4, w: 7, h: 0.35, fontSize: 13, bold: true, color: C.RED, charSpacing: 4 });
-  T(s, "Training Adaptations", { x: 0.8, y: 1.85, w: 8, h: 1.0, fontSize: 48, bold: true });
-  T(s, "Anaerobic & Aerobic Training", { x: 0.8, y: 2.85, w: 8, h: 0.7, fontSize: 30, color: C.MUT });
-  T(s, "How the body responds to training, why it matters for performance, and how to coach it", { x: 0.8, y: 3.75, w: 6.5, h: 0.9, fontSize: 16, color: C.TXT });
+  rect(s, 7.35, 0, 5.983, 7.5, { fill: C.ROYAL, name: "GRAD_CYAN_ROYAL" });
+  logo(s, 8.35, 0.9, 1.35, true);
   const steps = ["Training stimulus", "Signaling", "Adaptation", "Performance"];
-  steps.forEach((t, i) => { const y = 1.5 + i * 1.12; box(s, 9.2, y, 3.5, 0.78, { fill: C.PANEL, line: i === 2 ? C.RED : C.EDGE }); T(s, t, { x: 9.2, y, w: 3.5, h: 0.78, fontSize: 16, bold: true, align: "center", valign: "middle", color: i === 2 ? C.RED : C.TXT }); if (i < 3) arrow(s, 10.95, y + 0.8, 10.95, y + 1.1, C.MUT, 1.75); });
-  T(s, "Primary framework: NSCA's Essentials of Strength Training and Conditioning, Chapters 3, 5 and 6 · supported by peer-reviewed research", { x: 0.8, y: 6.55, w: 8, h: 0.5, fontSize: 11, color: C.DIM });
+  steps.forEach((t, i) => { const y = 3.0 + i * 0.95; box(s, 8.75, y, 3.6, 0.62, { fill: i === 2 ? C.WHITE : C.ROYAL, line: C.WHITE, lw: 1, r: 0.31 });
+    T(s, t, { x: 8.75, y, w: 3.6, h: 0.62, fontSize: 14, bold: true, align: "center", valign: "middle", color: i === 2 ? C.ROYAL : C.WHITE });
+    if (i < 3) arrow(s, 10.55, y + 0.64, 10.55, y + 0.93, C.WHITE, 1.5); });
+  T(s, "EVIDENCE BASED FITNESS  ·  COURSE FOR PERSONAL TRAINERS", { x: 0.8, y: 1.3, w: 6.5, h: 0.3, fontSize: 9.5, bold: true, color: C.MID, charSpacing: 1.5 });
+  T(s, "Training Adaptations", { x: 0.8, y: 1.8, w: 6.4, h: 1.7, fontSize: 44, bold: true, color: C.ROYAL });
+  T(s, "Anaerobic & Aerobic Training", { x: 0.8, y: 3.45, w: 6.4, h: 0.6, fontSize: 24, color: C.TXT });
+  line(s, 0.8, 4.35, 4.3, 4.35, C.EDGE, 1);
+  T(s, "How the body responds to training, why it matters for performance, and how to coach it", { x: 0.8, y: 4.6, w: 6.0, h: 0.9, fontSize: 14, color: C.MUT });
+  T(s, "Primary framework: NSCA's Essentials of Strength Training and Conditioning, Chapters 3, 5 and 6 · supported by peer-reviewed research", { x: 0.8, y: 6.5, w: 6.2, h: 0.5, fontSize: 9.5, color: C.DIM });
 }
 R.section("COURSE OVERVIEW");
 {
@@ -25,7 +31,7 @@ R.section("COURSE OVERVIEW");
     secs.forEach((t, i) => { const cx = x + (i % 5) * (cw + 0.2), cy = y + Math.floor(i / 5) * (ch + 0.3);
       box(s, cx, cy, cw, ch, { fill: C.PANEL, line: i < 6 ? C.EDGE : C.EDGE });
       T(s, String(i + 1).padStart(2, "0"), { x: cx + 0.2, y: cy + 0.2, w: 1.2, h: 0.7, fontSize: 30, bold: true, color: i < 6 ? C.RED : C.BLUE });
-      T(s, t, { x: cx + 0.2, y: cy + 1.0, w: cw - 0.4, h: ch - 1.2, fontSize: 15, bold: true });
+      T(s, t, { x: cx + 0.2, y: cy + 1.0, w: cw - 0.3, h: ch - 1.2, fontSize: 12.5, bold: true });
     });
     T(s, "Sections 2–6: anaerobic (resistance) training  ·  Sections 7–9: aerobic (endurance) training", { x, y: y + hh + 0.1, w, h: 0.3, fontSize: 11.5, color: C.MUT });
   } });
@@ -55,7 +61,7 @@ R.cols({ title: "Lactate and Acidosis: What We Know", tags: ["DEBATED"], refs: [
 ], apply: "Tell clients: lactate is fuel, not waste, and it isn't why they're sore two days later." });
 R.split({ title: "The Oxidative System", tags: ["ESTABLISHED"], refs: ["NSCA"], lead: "Mitochondria use oxygen to produce large amounts of ATP from carbohydrate, fat and some protein.", points: ["Fuels → acetyl-CoA → Krebs cycle → electron transport chain", "Oxygen is the **final electron acceptor**", "~32 ATP per glucose, ~33 per glycogen unit, >100 per palmitate (textbook values)", "Slowest rate, largest capacity; refills PCr during rest"], visual: V.flowV([{ h: "Carbohydrate · fat · protein", t: "broken down to acetyl-CoA" }, { h: "Krebs cycle", t: "loads electron carriers (NADH, FADH₂)" }, { h: "Electron transport chain", t: "O₂ accepts electrons → water", hot: true }, { h: "ATP", t: "large yield, slow rate" }]), apply: "Aerobic fitness supports recovery between sets and repeated sprints, not just endurance." });
 R.split({ title: "How the Energy Systems Interact", tags: ["ESTABLISHED", "ILLUSTRATIVE"], refs: ["Gastin2001", "NSCA"], lead: "All three systems contribute all the time. Intensity decides which one leads.", points: ["Trade-off: the fastest systems have the smallest capacity", "In **maximal** exercise, aerobic and anaerobic contributions are roughly equal at ~75 s (range 1–2 min)", "Zones of dominance apply only to all-out efforts", "Energy systems never switch on and off one at a time"], visual: V.continuum(), apply: "You can emphasize a system with intensity and duration, but you can never isolate one." });
-R.table({ title: "Work-to-Rest Ratios for Interval Conditioning", tags: ["GUIDELINE", "TEXTBOOK"], refs: ["NSCA"], lead: "Starting guidelines for targeting an energy system in interval conditioning (NSCA)", headers: ["Emphasiz", "% of max power", "Work duration", "Work : rest", "Resulting rest"], colW: [3.1, 2.1, 2.1, 2.1, 2.7], rows: [
+R.table({ title: "Work-to-Rest Ratios for Interval Conditioning", tags: ["GUIDELINE", "TEXTBOOK"], refs: ["NSCA"], lead: "Starting guidelines for targeting an energy system in interval conditioning (NSCA)", headers: ["Emphasis", "% of max power", "Work duration", "Work : rest", "Resulting rest"], colW: [3.1, 2.1, 2.1, 2.1, 2.7], rows: [
   ["Phosphagen", "90–100%", "5–10 s", "1:12 – 1:20", "~1–3.5 min"], ["Fast glycolysis", "75–90%", "15–30 s", "1:3 – 1:5", "~45–150 s"], ["Fast glycolysis + oxidative", "30–75%", "1–3 min", "1:3 – 1:4", "~3–12 min"], ["Oxidative", "20–30%", "> 3 min", "1:1 – 1:3", "equal to 3× work"]],
   note: "These ratios are for **interval conditioning**, not rest between resistance-training sets. Adjust to the client's fitness and whether they can repeat the target output.", noteY: 3.85,
   apply: "Start with the guideline, then watch performance. If output drops sharply, extend rest or shorten the work." });
@@ -260,8 +266,9 @@ R.scenario({ title: "Scenario: In-Season Athlete with Limited Time", tags: ["GUI
 R.section("REFERENCES");
 for (let p = 0; p < 3; p++) {
   const s = pres.addSlide({ masterName: "DARK" });
+  rect(s, 0, 0, 13.333, 0.07, { fill: C.ROYAL, name: "GRAD_ROYAL_GREY" });
   s.addText("References (" + (p + 1) + "/3)", { placeholder: "title" });
-  T(s, "REFERENCES", { x: 0.6, y: 0.2, w: 7, h: 0.28, fontSize: 10.5, bold: true, color: C.RED, charSpacing: 3 });
+  T(s, "REFERENCES", { x: 0.6, y: 0.24, w: 7, h: 0.26, fontSize: 9.5, bold: true, color: C.MID, charSpacing: 3 });
   const chunk = REFS.slice(p * 16, p * 16 + 16);
   [chunk.slice(0, 8), chunk.slice(8)].forEach((col, ci) => {
     const runs = [];
@@ -269,12 +276,20 @@ for (let p = 0; p < 3; p++) {
       const n = p * 16 + ci * 8 + i + 1;
       runs.push({ text: "[" + n + "] ", options: { bold: true, color: C.RED } });
       runs.push({ text: a, options: { color: C.TXT, breakLine: true } });
-      runs.push({ text: b, options: { color: k === "NSCA" ? C.RED : C.MUT, bold: k === "NSCA", breakLine: i < col.length - 1, paraSpaceAfter: 6 } });
+      runs.push({ text: b, options: { color: k === "NSCA" ? C.ROYAL : C.MUT, bold: k === "NSCA", breakLine: i < col.length - 1, paraSpaceAfter: 6 } });
     });
-    T(s, runs, { x: 0.6 + ci * 6.15, y: 1.45, w: 5.95, h: 5.3, fontSize: 11.5 });
+    T(s, runs, { x: 0.6 + ci * 6.15, y: 1.45, w: 5.95, h: 5.1, fontSize: 10.5 });
   });
-  T(s, "Training Adaptations · Anaerobic & Aerobic Training", { x: 0.6, y: 7.02, w: 6, h: 0.28, fontSize: 10, color: C.DIM });
-  if (p === 2) T(s, "All journal references verified in PubMed (DOIs given where PubMed lists one). The NSCA textbook details could not be verified because the source PDF was not supplied. See the separate Scientific Audit Report for corrections made to the source.", { x: 6.75, y: 6.1, w: 5.95, h: 0.6, fontSize: 11, italic: true, color: C.MUT });
+  T(s, "Training Adaptations · Anaerobic & Aerobic Training", { x: 1.75, y: 7.02, w: 6, h: 0.28, fontSize: 9.5, color: C.DIM, valign: "middle" });
+  if (p === 2) T(s, "All journal references verified in PubMed (DOIs given where PubMed lists one). The NSCA textbook details could not be verified because the source PDF was not supplied. See the separate Scientific Audit Report for corrections made to the source.", { x: 6.75, y: 5.85, w: 5.95, h: 0.75, fontSize: 10, italic: true, color: C.MUT });
 }
 
+{
+  const s = pres.addSlide({ masterName: "PLAIN" });
+  rect(s, 0, 0, 13.333, 7.5, { fill: C.ROYAL });
+  rect(s, 0, 7.2, 13.333, 0.3, { fill: C.ROYAL, name: "GRAD_CYAN_ROYAL_D" });
+  logo(s, 4.67, 2.2, 1.4, true);
+  T(s, "Evidence Based Fitness", { x: 1.5, y: 3.9, w: 10.333, h: 0.5, fontSize: 20, color: C.WHITE, align: "center" });
+  T(s, "Training Adaptations · Anaerobic & Aerobic Training", { x: 1.5, y: 4.5, w: 10.333, h: 0.4, fontSize: 13, color: C.WHITE, align: "center" });
+}
 pres.writeFile({ fileName: OUT }).then(() => console.log("wrote", OUT));

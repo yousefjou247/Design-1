@@ -10,7 +10,7 @@ module.exports = function (pres, h, rich) {
     const yy = y + (hh - bh) / 2;
     steps.forEach((st, i) => {
       const bx = x + i * (bw + gap); const hot = st.hot;
-      box(s, bx, yy, bw, bh, { fill: hot ? C.REFF ?? C.PANEL2 : C.PANEL2, line: hot ? C.RED : C.EDGE });
+      box(s, bx, yy, bw, bh, { fill: hot ? C.CREAM : C.PANEL2, line: hot ? C.RED : C.EDGE });
       T(s, rich(st.h), { x: bx + 0.12, y: yy + 0.12, w: bw - 0.24, h: 0.5, fontSize: o.hfs ?? 14, bold: true, color: hot ? C.RED : C.TXT, align: "center" });
       if (st.t) T(s, rich(st.t), { x: bx + 0.12, y: yy + 0.62, w: bw - 0.24, h: bh - 0.7, fontSize: o.tfs ?? 11.5, color: C.MUT, align: "center" });
       if (i < n - 1) arrow(s, bx + bw + 0.04, yy + bh / 2, bx + bw + gap - 0.04, yy + bh / 2, C.MUT, 1.75);
@@ -20,7 +20,7 @@ module.exports = function (pres, h, rich) {
     const n = steps.length, gap = 0.22, bh = (hh - gap * (n - 1)) / n;
     steps.forEach((st, i) => {
       const by = y + i * (bh + gap); const hot = st.hot;
-      box(s, x, by, w, bh, { fill: C.PANEL2, line: hot ? C.RED : C.EDGE });
+      box(s, x, by, w, bh, { fill: hot ? C.CREAM : C.PANEL2, line: hot ? C.RED : C.EDGE });
       T(s, rich(st.h), { x: x + 0.18, y: by, w: w * 0.42, h: bh, fontSize: o.hfs ?? 13.5, bold: true, color: hot ? C.RED : C.TXT, valign: "middle" });
       if (st.t) T(s, rich(st.t), { x: x + w * 0.42 + 0.1, y: by, w: w * 0.58 - 0.25, h: bh, fontSize: o.tfs ?? 11.5, color: C.MUT, valign: "middle" });
       if (i < n - 1) arrow(s, x + w / 2, by + bh + 0.02, x + w / 2, by + bh + gap - 0.02, C.MUT, 1.5);
@@ -38,7 +38,7 @@ module.exports = function (pres, h, rich) {
   };
   V.atp = () => (s, x, y, w, hh) => {
     box(s, x, y, w, 1.0, { fill: C.PANEL2, line: C.EDGE });
-    T(s, [{ text: "ATP + H₂O  ", options: { color: C.RED, bold: true } }, { text: "→  ADP + Pi + H⁺ + energy", options: { bold: true } }], { x, y, w, h: 1.0, align: "center", valign: "middle", fontSize: 20 });
+    T(s, [{ text: "ATP + H₂O  ", options: { color: C.RED, bold: true } }, { text: "→  ADP + Pi + H⁺ + energy", options: { bold: true } }], { x, y, w, h: 1.0, align: "center", valign: "middle", fontSize: 16 });
     const rows = [["Myosin ATPase", "cross-bridge cycling → contraction"], ["Ca²⁺ ATPase", "pumps calcium back → relaxation"], ["Na⁺/K⁺ ATPase", "restores membrane potential → excitability"]];
     const ry = y + 1.25, rh = (hh - 1.25 - 0.3) / 3;
     rows.forEach(([a, b], i) => {
@@ -75,14 +75,14 @@ module.exports = function (pres, h, rich) {
     const X = x + 0.45, Y = y + 0.35, W = w - 0.6, Hh = hh - 0.85;
     const r = (t) => 0.92 * Math.exp(-t / 0.09) + 0.04, a = (t) => 0.72 * Math.exp(-Math.pow((t - 0.2) / 0.14, 2)) + 0.05, o = (t) => 0.13 + 0.8 * (1 - Math.exp(-t / 0.3));
     const sum = (t) => r(t) + a(t) + o(t);
-    curve(s, X, Y, W, Hh, (t) => o(t) / sum(t), { area: true, color: C.BLUE, ft: 55 });
-    curve(s, X, Y, W, Hh, (t) => a(t) / sum(t), { area: true, color: C.MUT, ft: 55 });
-    curve(s, X, Y, W, Hh, (t) => r(t) / sum(t), { area: true, color: C.RED, ft: 45 });
+    curve(s, X, Y, W, Hh, (t) => o(t) / sum(t), { area: true, color: C.CYAN, ft: 45 });
+    curve(s, X, Y, W, Hh, (t) => a(t) / sum(t), { area: true, color: C.MID, ft: 45 });
+    curve(s, X, Y, W, Hh, (t) => r(t) / sum(t), { area: true, color: C.ROYAL, ft: 35 });
     axes(s, X, Y, W, Hh, "Time into a maximal effort →", "Share of ATP");
-    [["Phosphagen", C.RED], ["Glycolytic", C.MUT], ["Oxidative", C.BLUE]].forEach(([n, c], i) => { rect(s, X + 0.1 + i * 1.6, y + 0.05, 0.22, 0.14, { fill: c }); T(s, n, { x: X + 0.38 + i * 1.6, y: y - 0.02, w: 1.2, h: 0.28, fontSize: 10.5, color: C.MUT }); });
+    [["Phosphagen", C.ROYAL], ["Glycolytic", C.MID], ["Oxidative", C.CYAN]].forEach(([n, c], i) => { rect(s, X + 0.1 + i * 1.6, y + 0.05, 0.22, 0.14, { fill: c }); T(s, n, { x: X + 0.38 + i * 1.6, y: y - 0.02, w: 1.2, h: 0.28, fontSize: 10.5, color: C.MUT }); });
     tag(s, x + w - 1.65, y + Hh + 0.75 - 0.3);
   };
-  V.neural = () => V.flowV([{ h: "Motor cortex", t: "voluntary command (central drive)" }, { h: "Corticospinal tract", t: "descending pathway" }, { h: "Spinal α-motor neuron", t: "excitability can change with training" }, { h: "Muscle fibers", t: "one motor neuron + its fibers = a motor unit", hot: true }]);
+  V.neural = () => V.flowV([{ h: "Motor cortex", t: "voluntary command (central drive)" }, { h: "Corticospinal tract", t: "descending pathway" }, { h: "α-motor neuron", t: "excitability can change with training" }, { h: "Muscle fibers", t: "one motor neuron + its fibers = a motor unit", hot: true }]);
   V.size = () => (s, x, y, w, hh) => {
     const X = x + 0.3, base = y + hh - 0.7;
     const units = [0.32, 0.42, 0.55, 0.7, 0.88, 1.08];
@@ -153,15 +153,15 @@ module.exports = function (pres, h, rich) {
   V.synovial = () => V.flowH([{ h: "Load", t: "joint compression squeezes fluid out of cartilage" }, { h: "Unload", t: "fluid and nutrients drawn back in" }, { h: "Nutrition", t: "avascular cartilage relies on this diffusion", hot: true }], { bh: 1.8 });
   V.hearts = () => (s, x, y, w, hh) => {
     const bw = (w - 0.4) / 3;
-    [["Control", 0.36, 0.95, C.MUT], ["Strength-trained", 0.44, 0.88, C.RED], ["Endurance-trained", 0.39, 1.1, C.BLUE]].forEach(([n, rwt, cav, c], i) => {
+    [["Control", 0.36, 0.95, C.MUT], ["Strength", 0.44, 0.88, C.RED], ["Endurance", 0.39, 1.1, C.BLUE]].forEach(([n, rwt, cav, c], i) => {
       const cx = x + i * (bw + 0.2) + bw / 2, cy = y + hh * 0.45, outer = 1.55 + (i === 2 ? 0.25 : i === 1 ? 0.1 : 0);
       oval(s, cx - outer / 2, cy - outer / 2, outer, outer, { fill: c, ft: 35 });
       const inner = outer * cav * (1 - rwt);
       oval(s, cx - inner / 2, cy - inner / 2, inner, inner, { fill: C.BG });
       T(s, n, { x: cx - bw / 2, y: cy + outer / 2 + 0.1, w: bw, h: 0.3, fontSize: 12.5, bold: true, align: "center", color: c });
-      T(s, "relative wall thickness " + rwt.toFixed(2), { x: cx - bw / 2, y: cy + outer / 2 + 0.38, w: bw, h: 0.28, fontSize: 10.5, align: "center", color: C.MUT });
+      T(s, "RWT " + rwt.toFixed(2), { x: cx - bw / 2, y: cy + outer / 2 + 0.38, w: bw, h: 0.28, fontSize: 10.5, align: "center", color: C.MUT });
     });
-    T(s, "Schematic (not to scale); values: Pluim 2000 meta-analysis", { x, y: y + hh - 0.3, w, h: 0.28, fontSize: 10, color: C.DIM, align: "center", italic: true });
+    T(s, "RWT = relative wall thickness. Schematic (not to scale); values: Pluim 2000 meta-analysis", { x, y: y + hh - 0.3, w, h: 0.28, fontSize: 10, color: C.DIM, align: "center", italic: true });
   };
   V.ampk = () => (s, x, y, w, hh) => {
     const bw = (w - 0.8) / 2;
