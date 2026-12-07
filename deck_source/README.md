@@ -1,6 +1,6 @@
 # Deck source
 
-Regenerates `Bioenergetics_of_Exercise.pptx`.
+Regenerates the decks. Beginner edition (30 slides): `build_v6.js` + `notes_v6.js` + `post_v6.py`. EBF 20-slide edition: `build_ebf.js` + `notes.js` + `post_ebf.py`. Original edition: `build.js` + `notes.js` + `post.py`.
 
 - `build.js`: pptxgenjs script that builds all 20 slides (native, editable shapes and charts).
 - `notes.js`: English speaker notes for every slide (Opening, Science, Key terms, Visual walkthrough, Coaching application, Transition).
