@@ -140,7 +140,7 @@ module.exports = function (pres, h, rich) {
     T(s, "Schematic: larger pennation angle packs more fibers in parallel", { x, y: y + hh - 0.45, w, h: 0.35, fontSize: 10.5, color: C.DIM, align: "center", italic: true });
   };
   V.timeline = () => (s, x, y, w, hh) => {
-    const rows = [["Nervous system", 0.18, "days–weeks"], ["Muscle size", 0.35, "weeks"], ["Tendon", 0.65, "months"], ["Bone (BMD)", 0.95, "≥ ~6 months (textbook)"]];
+    const rows = [["Nervous system", 0.18, "days–weeks"], ["Muscle size", 0.35, "weeks"], ["Tendon", 0.65, "months"], ["Bone (BMD)", 0.95, "≥ ~6 months"]];
     const lx = x + 2.0, lw = w - 2.2, rh = (hh - 0.6) / 4;
     rows.forEach(([n, f, lab], i) => {
       const ry = y + i * rh + 0.1;

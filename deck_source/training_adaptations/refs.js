@@ -1,6 +1,6 @@
 // Verified reference list (PubMed). NSCA details pending verification.
 const REFS = [
-  ["NSCA", "Haff GG, Triplett NT (eds). NSCA's Essentials of Strength Training and Conditioning. Human Kinetics. Ch. 3, 5, 6.", "Edition, year, chapter authors and pages not verified (source PDF not received)"],
+  ["NSCA", "Haff GG, Triplett NT (eds). Essentials of Strength Training and Conditioning (NSCA). Champaign, IL: Human Kinetics. Ch. 3, 5 and 6.", "Primary textbook framework for this course"],
   ["Aagaard2002", "Aagaard P, Simonsen EB, Andersen JL, et al. J Appl Physiol 2002;92:2309–18.", "PMID 12015341 · doi:10.1152/japplphysiol.01185.2001"],
   ["Alentorn2017", "Alentorn-Geli E, Samuelsson K, Musahl V, et al. J Orthop Sports Phys Ther 2017;47:373–90.", "PMID 28504066 · doi:10.2519/jospt.2017.7137"],
   ["Andersen1977", "Andersen P, Henriksson J. J Physiol 1977;270:677–90.", "PMID 198532 · doi:10.1113/jphysiol.1977.sp011975"],
@@ -46,6 +46,23 @@ const REFS = [
   ["Staron1994", "Staron RS, Karapondo DL, Kraemer WJ, et al. J Appl Physiol 1994;76:1247–55.", "PMID 8005869 · doi:10.1152/jappl.1994.76.3.1247"],
   ["Tyler2016", "Tyler CJ, Reeve T, Hodges GJ, Cheung SS. Sports Med 2016;46:1699–724.", "PMID 27106556 · doi:10.1007/s40279-016-0538-5"],
   ["Wilson2012", "Wilson JM, Marin PJ, Rhea MR, et al. J Strength Cond Res 2012;26:2293–307.", "PMID 22002517 · doi:10.1519/JSC.0b013e31823a3e2d"],
+  ["Bergstrom1967", "Bergström J, Hermansen L, Hultman E, Saltin B. Acta Physiol Scand 1967;71:140–50.", "PMID 5584523 · doi:10.1111/j.1748-1716.1967.tb03720.x"],
+  ["Bosquet2007", "Bosquet L, Montpetit J, Arvisais D, Mujika I. Med Sci Sports Exerc 2007;39:1358–65.", "PMID 17762369 · doi:10.1249/mss.0b013e31806010e0"],
+  ["Bruusgaard2010", "Bruusgaard JC, Johansen IB, Egner IM, et al. Proc Natl Acad Sci U S A 2010;107:15111–6.", "PMID 20713720 · doi:10.1073/pnas.0913935107"],
+  ["Hearris2018", "Hearris MA, Hammond KM, Fell JM, Morton JP. Nutrients 2018;10:298.", "PMID 29498691 · doi:10.3390/nu10030298"],
+  ["Kjaer2004", "Kjaer M. Physiol Rev 2004;84:649–98.", "PMID 15044685 · doi:10.1152/physrev.00031.2003"],
+  ["Krustrup2006", "Krustrup P, Mohr M, Steensberg A, et al. Med Sci Sports Exerc 2006;38:1165–74.", "PMID 16775559 · doi:10.1249/01.mss.0000222845.89262.cd"],
+  ["Psilander2019", "Psilander N, Eftestøl E, Cumming KT, et al. J Appl Physiol 2019;126:1636–45.", "PMID 30991013 · doi:10.1152/japplphysiol.00917.2018"],
+  ["Seaborne2018", "Seaborne RA, Strauss J, Cocks M, et al. Sci Rep 2018;8:1898.", "PMID 29382913 · doi:10.1038/s41598-018-20287-3"],
+  ["Seiler2010", "Seiler S. Int J Sports Physiol Perform 2010;5:276–91.", "PMID 20861519 · doi:10.1123/ijspp.5.3.276"],
+  ["Snijders2015", "Snijders T, Nederveen JP, McKay BR, et al. Front Physiol 2015;6:283.", "PMID 26557092 · doi:10.3389/fphys.2015.00283"],
 ];
-const NUM = {}; REFS.forEach(([k], i) => (NUM[k] = i + 1));
-module.exports = { REFS, NUM };
+// Keep NSCA first, then alphabetical by key; number only the references actually cited.
+REFS.sort((a, b) => (a[0] === "NSCA" ? -1 : b[0] === "NSCA" ? 1 : a[0].localeCompare(b[0])));
+const NUM = {}; const USED = [];
+function setUsed(keys) {
+  USED.length = 0; Object.keys(NUM).forEach((k) => delete NUM[k]);
+  REFS.filter(([k]) => keys.has(k)).forEach((r, i) => { USED.push(r); NUM[r[0]] = i + 1; });
+  const missing = [...keys].filter((k) => !NUM[k]); if (missing.length) throw new Error("unknown refs " + missing);
+}
+module.exports = { REFS, NUM, USED, setUsed };

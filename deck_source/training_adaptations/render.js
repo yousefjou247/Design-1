@@ -58,7 +58,7 @@ module.exports = function (pres) {
     const s = pres.addSlide({ masterName: master });
     rect(s, 0, 0, 13.333, 0.07, { fill: C.ROYAL, name: "GRAD_ROYAL_GREY" });
     if (spec.title) s.addText(glyph(spec.title), { placeholder: "title" });
-    T(s, sectionLabel, { x: 0.6, y: 0.24, w: 7, h: 0.26, fontSize: 9.5, bold: true, color: C.MID, charSpacing: 3 });
+    T(s, sectionLabel, { x: 0.6, y: 0.24, w: 7.6, h: 0.26, fontSize: 9.5, bold: true, color: C.MID, charSpacing: 3 });
     T(s, "Training Adaptations · Anaerobic & Aerobic Training", { x: 1.75, y: 7.02, w: 6, h: 0.28, fontSize: 9.5, color: C.DIM, valign: "middle" });
     tags(s, spec.tags); refsLine(s, spec.refs);
     if (spec.notes) s.addNotes(spec.notes);
@@ -92,6 +92,15 @@ module.exports = function (pres) {
     const bottom = spec.apply ? 5.6 : 6.4;
     let y = 1.5; const w = spec.textW ?? 6.3;
     if (spec.lead) y = textBlock(s, spec.lead, 0.6, y, w, { fs: 15.5, bold: true, color: C.ROYAL }) + 0.18;
+    if (spec.leadRows) {
+      spec.leadRows.forEach((r, i) => {
+        box(s, 0.6, y, w, 0.62, { fill: i ? C.CREAM : C.PANEL, r: 0.04 }); rect(s, 0.6, y, 0.07, 0.62, { fill: i ? C.MID : C.ROYAL });
+        T(s, r.k, { x: 0.82, y: y + 0.07, w: w - 0.3, h: 0.24, fontSize: 12.5, bold: true, color: C.ROYAL });
+        T(s, r.t, { x: 0.82, y: y + 0.32, w: w - 0.3, h: 0.26, fontSize: 11.5, color: C.TXT });
+        y += 0.72;
+      });
+      y += 0.1;
+    }
     if (spec.points) y = bullets(s, spec.points, 0.6, y, w, { fs: spec.fs ?? 14 });
     if (spec.visual) spec.visual(s, 0.6 + w + 0.4, 1.5, 12.7 - (0.6 + w + 0.4), bottom - 1.5);
     if (spec.apply) apply(s, spec.apply);

@@ -38,3 +38,17 @@ ABF Academy = EBF (Evidence Based Fitness), as you confirmed.
 5. **No example presentations** in the Drive. Layout details such as grid, footer, tables and charts were built from the guidelines' rules, not copied from an existing EBF course deck.
 
 **Before presenting:** install Montserrat (free on Google Fonts) on the presenting computer.
+
+
+## 4. Revision 2 additions
+
+- **Chapter labels:**
+  - Small spaced capitals in mid-blue (#2F95C9) above every title replace the full-slide section dividers.
+  - Summary slides are titled by topic, e.g. "Summary: Neural Adaptations".
+- **Anatomical illustrations:** motor unit, H-reflex and V-wave pathways, satellite cells, myonuclei, pennation angle, tendon and bone.
+  - **Artwork:** drawn as vector graphics in the brand palette and placed as high-resolution images.
+    - Muscle and nerve in Royal Blue gradients.
+    - Tendon and bone in Cream and ivory.
+    - Active or new elements in Cyan.
+  - **Labels and step numbers:** native PowerPoint text, so they stay editable and use Montserrat.
+- **Native data diagrams:** the glycolysis lanes, lactate-threshold zones, critical-power curve and intensity domains are editable PowerPoint shapes.

@@ -160,7 +160,7 @@ Used **only** where needed and labelled "NSCA (as reported in source; not verifi
 6. **All invented coaching numbers** were replaced with generic scenarios.
 7. **All training recommendations** (work:rest ratios, rest intervals, volume, separation times) are labelled as **starting guidelines**, not universal rules.
 
-## H. Final quality control (EBF edition, 104 slides)
+## H. Quality control of the earlier EBF edition (104 slides, superseded)
 
 | Check | Result |
 |---|---|
@@ -175,3 +175,66 @@ Used **only** where needed and labelled "NSCA (as reported in source; not verifi
 | Overlap and readability | Every slide was rendered and inspected. Label overlaps on four diagrams (glycolysis, lactate curve, critical power, course map) were fixed. |
 | File integrity | The PPTX passed Office XML validation. The PDF exported at 104 pages (103 content slides plus the EBF closing slide). |
 | Charts | Native, editable PowerPoint charts, used only for published study data. Schematics are tagged "ILLUSTRATIVE". |
+
+
+## I. Revision 2: slide-by-slide changes (final deck, 89 slides)
+
+Old slide numbers refer to the 104-slide EBF edition. New numbers refer to the final deck.
+
+### I.1 Requested edits
+
+| Old | New | Change made |
+|---|---|---|
+| 10 | 10–12 | The "(textbook values)" wording is removed. Palmitate is defined as a 16-carbon saturated fatty acid (C16:0). The glycogen material needed more room, so two new slides follow. **Slide 11:** a lane diagram of blood glucose vs muscle glycogen entering glycolysis, showing the ATP invested at each step and the net yield (2 vs 3 ATP). It also has caveats: the advantage applies to glycolysis only; storing glycogen costs UTP; branch-point units still need hexokinase. **Slide 12:** why glycogen stores matter before hard work, with match data from Krustrup 2006. |
+| 14 | 15 | Acute responses and chronic adaptations are now on separate, visually distinct lines. **Note 1:** these terms were in the lead text of "From Stimulus to Adaptation", which was slide 13 in the earlier deck (slide 14 was the summary). **Note 2:** the label reads "Acute responses", the NSCA term. A single session produces a response, not an adaptation. |
+| 16 | 19–20 | **Slide 19:** a new motor unit illustration showing the spinal cord, cell body, dendrites, myelinated axon, axon branches, neuromuscular junctions, and the fibers of one unit interspersed with fibers of other units. **Slide 20:** new H-reflex and V-wave pathway diagrams, each with how it is elicited, the pathway and what it reflects. It includes the Aagaard 2002 data and the caveat that neither measure directly or separately measures central drive. |
+| 20, 22 | — | Deleted. |
+| 28 | 29–30 | **Slide 29:** satellite-cell sequence (quiescent → activation → proliferation → differentiation → fusion and a new myonucleus). **Slide 30:** myonuclei and "muscle memory" (untrained → trained → detrained → retrained). Each finding is labelled: ESTABLISHED for the animal data, DEBATED for humans, PROPOSED for epigenetic memory. |
+| 30 | 32 | Rebuilt as a unipennate diagram labelling the aponeuroses, fascicles, tendon, line of action and a shaded angle marker (θ). The text explains the F × cos θ trade-off. |
+| 36 | 37 | The flowchart is replaced by an annotated tendon model: muscle, tendon and bone attachment, plus a magnified view of collagen crimp at rest, during loading and after remodeling, numbered 1–5 on the tissue. |
+| 39 | 40 | "Textbook value" removed. Replaced by a shaded femur model (trabecular cutaway, greater trochanter), an osteon close-up (osteocytes, canaliculi, fluid shear) and a bone-surface view (osteoblasts, osteoid), numbered 1–5. The Cussler 2003 trochanter finding moved to the Coach's Take. |
+| 45–47 | — | Deleted (androgen receptors, pressor response, cardiac remodeling). Related summary bullets were updated. |
+| 55 | 51 | The "load that maximizes power" bullet and its supporting content were removed, along with the NSCA reference-values tag it needed. |
+| 57 | — | Deleted (SAID specificity). |
+| 60 | 55 | "Textbook guideline" removed. The taper guidance now cites a verified meta-analysis (Bosquet 2007): ~2 weeks, volume cut 41–60%, intensity and frequency kept. |
+| 65 | 60 | The "Values from NSCA" bullet was removed. The chart is kept, and the remaining two bullets were rebalanced. |
+| 66 | 61 | "(textbook values)" removed. |
+| 69 | 64 | "Verify against the textbook" removed. The lead now reads "Typical values reported in NSCA Table 6.2". |
+| 75 | — | Deleted (fiber adaptations to aerobic training). |
+| 83 + 84 | 75 | Merged. A new lactate curve shows LT1/VT1 and LT2/VT2 (≈ MLSS) markers, Zones 1–3 labelled on the graph, and the moderate, heavy and severe domains beneath it. The fixed 4 mmol/L OBLA line is labelled as a reference, not an individual threshold. The y-axis is in mmol/L and the curve is labelled illustrative. The ventilatory-threshold and talk-test content from slide 84 is built into the threshold cards. Slide 84 was then deleted. |
+| 85 | 76–77 | **Slide 76:** critical power and W′ with the shaded W′ area and the equation t = W′/(P − CP), every variable defined, plus a note that CP cannot be held indefinitely. **Slide 77:** VO₂ response in the moderate, heavy and severe domains, with CP as the heavy/severe boundary. |
+| 91 | 82 | Column headings are now "Anaerobic training" and "Aerobic training". |
+| 94, 95, 97, 98 | — | Deleted. |
+
+### I.2 Changes across the whole deck
+
+- **Structure:** three chapters only.
+  - Chapter 1: Bioenergetics of Exercise and Training.
+  - Chapter 2: Adaptations to Anaerobic Training.
+  - Chapter 3: Adaptations to Aerobic Training.
+- **Navigation:** all 10 title-only section dividers were removed. A small chapter label above each title shows where the audience is (e.g. "CHAPTER 2 · ANAEROBIC TRAINING · NEURAL ADAPTATIONS"). The course map now shows the three chapters, and the learning objectives moved to a single slide.
+- **Moved slides:**
+  - "Acute Responses vs Chronic Adaptations" and "How the Body Systems Interact" moved into Chapter 1.
+  - The in-season scenario moved to the end of Chapter 2.
+  - The comparison table, "Choosing Variables for the Target Adaptation" and the strength-plus-5-km scenario now close Chapter 3.
+- **Placeholder wording:**
+  - No "textbook", "unverified" or "verify" placeholder phrases remain anywhere, including slides not named in the instructions (35, 50, 63, 68, 71), for consistency.
+  - The tag "TEXTBOOK VALUES · UNVERIFIED" is now "NSCA REFERENCE VALUES". These values still could not be checked against the textbook itself (see Section F).
+- **References:**
+  - 10 new references were checked in PubMed: Bergström 1967, Bosquet 2007, Bruusgaard 2010, Hearris 2018, Kjaer 2004, Krustrup 2006, Psilander 2019, Seaborne 2018, Seiler 2010 and Snijders 2015.
+  - The reference list is now built only from cited references: 56 in total, all cited on at least one slide.
+
+### I.3 Final QC (89 slides)
+
+| Check | Result |
+|---|---|
+| Every requested edit made | Yes (table I.1) |
+| Requested deletions removed | 20, 22, 45, 46, 47, 57, 75, 84, 94, 95, 97, 98: none of their titles appear in the final text |
+| Slide 84 content merged before deletion | Yes: VT1, VT2, the talk test and the threshold correspondence appear on slide 75 |
+| Only three chapters | Yes; no "SECTION" labels and no title-only divider slides remain |
+| Placeholder phrases | 0 matches in the PDF text and in the PPTX XML |
+| Arabic characters | 0 |
+| Spelling | Dictionary check passed; the only flagged words are technical terms and author names |
+| Office XML validation | Passed |
+| PDF and PPTX match | The PDF is exported from the final PPTX; both have 89 slides in the same order |
+| New illustrations | Native, editable PowerPoint labels over SVG-rendered artwork; schematics are tagged ILLUSTRATIVE |
