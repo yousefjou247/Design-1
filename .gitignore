@@ -1,0 +1,13 @@
+.env
+.venv/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+*.db
+*.db-*
+client_secret*.json
+google_client_secret*.json
+token*.json
+.DS_Store
