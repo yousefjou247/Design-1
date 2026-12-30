@@ -1,6 +1,6 @@
 // Slide renderers for the Training Adaptations deck.
 const { C, FONT, H, TAGS, glyph } = require("./lib.js");
-const { NUM } = require("./refs.js");
+const { NUM, SHORT } = require("./refs.js");
 
 const FOOT = "Aerobic Endurance Program Design · NSCA Essentials 5e, Ch. 21";
 module.exports = function (pres) {
@@ -53,7 +53,7 @@ module.exports = function (pres) {
   function refsLine(s, keys = [], src) {
     const parts = [];
     if (src) parts.push("Source: NSCA Essentials 5e, Ch. 21, " + src);
-    if (keys.length) { const nums = keys.map((k) => { if (!NUM[k]) throw new Error("ref " + k); return NUM[k]; }).sort((a, b) => a - b); parts.push("See also [" + nums.join(", ") + "]"); }
+    if (keys.length) parts.push("See also: " + keys.map((k) => { if (!SHORT[k]) throw new Error("ref " + k); return SHORT[k]; }).join("; "));
     if (parts.length) T(s, parts.join("   ·   "), { x: 0.6, y: 6.56, w: 11, h: 0.24, fontSize: 9, color: C.DIM });
   }
   function frame(spec, master = "DARK") {

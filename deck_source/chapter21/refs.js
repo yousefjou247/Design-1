@@ -11,4 +11,5 @@ function setUsed(keys) {
   REFS.filter(([k]) => keys.has(k)).forEach((r, i) => { USED.push(r); NUM[r[0]] = i + 1; });
   const missing = [...keys].filter((k) => !NUM[k]); if (missing.length) throw new Error("unknown refs " + missing);
 }
-module.exports = { REFS, NUM, USED, setUsed };
+const SHORT = { Seiler2010: "Seiler (2010), Int J Sports Physiol Perform 5:276–91", Poole2016: "Poole et al. (2016), Med Sci Sports Exerc 48:2320–34", Faude2009: "Faude et al. (2009), Sports Med 39:469–90" };
+module.exports = { REFS, NUM, USED, setUsed, SHORT };
